@@ -1,0 +1,7 @@
+running hook /app/hooks/post_start.py
+ledger v1.2 listening
+172.18.0.1 - - [16/Dec/2026 22:00:19] "GET /health HTTP/1.1" 200 -
+172.18.0.1 - - [16/Dec/2026 22:00:19] "GET /health HTTP/1.1" 200 -
+172.18.0.1 - - [16/Dec/2026 22:00:19] "GET /api/notes HTTP/1.1" 200 -
+172.18.0.1 - - [16/Dec/2026 22:00:30] "GET / HTTP/1.1" 404 -
+172.18.0.1 - - [16/Dec/2026 22:00:34] "GET /favicon.ico HTTP/1.1" 404 -

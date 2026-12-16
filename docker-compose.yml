@@ -1,0 +1,15 @@
+name: mid08
+services:
+  ledger:
+    build:
+      context: .
+      args:
+        RELEASE: ${RELEASE:-v1.2}
+    environment:
+      API_TOKEN: ${API_TOKEN:-s3cr3t-rotate-me}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - data:/data
+volumes:
+  data:

@@ -1,0 +1,10 @@
+2026-12-16T22:00:09Z	objectives, authority and definition of recovered written to policy/recovery-objectives.md
+2026-12-16T22:00:19Z	v1.2 deployed and answering
+2026-12-16T22:00:40Z	incident acknowledged, clock started
+2026-12-16T22:00:41Z	evidence preserved and hashes checked (evidence/20261216T220040Z)
+2026-12-16T22:00:42Z	indicators of compromise reviewed
+2026-12-16T22:01:54Z	recovery path decided: rebuild
+2026-12-16T22:01:54Z	first recovery command issued
+2026-12-16T22:02:07Z	service restored on v1.0, clean volume, new token
+2026-12-16T22:02:07Z	old token refused (HTTP 401), new token accepted (HTTP 201)
+2026-12-16T22:02:33Z	known-good verified, recovery declared complete

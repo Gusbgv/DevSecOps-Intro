@@ -1,0 +1,11 @@
+--- .mid08/app.py.before	2026-12-16 22:08:56.396479993 +0000
++++ app.py	2026-12-16 22:08:59.723480161 +0000
+@@ -44,7 +44,7 @@
+ 
+ def report(q):
+     """Count pairs of similar notes that mention q."""
+-    notes = [row[0] for row in query("SELECT body FROM notes")]
++    notes = [row[0] for row in query("SELECT body FROM notes ORDER BY id DESC LIMIT 50")]
+     pairs = 0
+     for a in notes:
+         for b in notes:
