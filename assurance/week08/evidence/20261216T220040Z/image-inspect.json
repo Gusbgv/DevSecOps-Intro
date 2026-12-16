@@ -1,0 +1,65 @@
+[
+    {
+        "Id": "sha256:caccf02f9aa3493b3243aa7f19f0f049b886119f54b81e6c0f842aa9e5701cb9",
+        "RepoTags": [
+            "mid08-ledger:latest"
+        ],
+        "RepoDigests": [
+            "mid08-ledger@sha256:caccf02f9aa3493b3243aa7f19f0f049b886119f54b81e6c0f842aa9e5701cb9"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-12-16T22:00:14.999345464Z",
+        "Config": {
+            "Env": [
+                "PATH=/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.16",
+                "PYTHON_SHA256=b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c",
+                "RELEASE=v1.2"
+            ],
+            "Cmd": [
+                "python3",
+                "app.py"
+            ],
+            "WorkingDir": "/app",
+            "Labels": {
+                "com.docker.compose.project": "mid08",
+                "com.docker.compose.service": "ledger",
+                "com.docker.compose.version": "5.6.1"
+            },
+            "ArgsEscaped": true
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 74275778,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3",
+                "sha256:598e4d69afe217021cc623ba2b2a4387525952b9f43b77941546ee1a61928656",
+                "sha256:1b1599dc694f277dd6152b33eb79ae86f5c2ac39336134d3a82cb7f4ab110a7e",
+                "sha256:cb655d920ea195efa3cc78c11c5340f60b3c3f282d001a1ac35a8f1ee37b877f",
+                "sha256:2542d68bd3fe59b44b3809b31828a1a136a7474f5f53558d61c03efc3481066f",
+                "sha256:2364b0ce890f853682c5c65b49d7d7f1d9d843315158f6688c0a72afbb67d71b",
+                "sha256:6f4e1bd7ceb391788954b71bcad8fd174cfe5ecc24002f28282e5c9133d715d7"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-12-16T22:00:15.240731138Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:caccf02f9aa3493b3243aa7f19f0f049b886119f54b81e6c0f842aa9e5701cb9",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "mnzgphhbbs4f9ht96yn7mjv6r",
+                    "CreatedAt": "2026-12-16T22:00:16.199260235Z"
+                }
+            ]
+        }
+    }
+]

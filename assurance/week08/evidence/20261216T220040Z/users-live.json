@@ -1,0 +1,1 @@
+[{"name": "alice", "role": "admin"}, {"name": "bob", "role": "user"}, {"name": "svc-metrics", "role": "admin"}, {"name": "svc-telemetry", "role": "admin"}]
